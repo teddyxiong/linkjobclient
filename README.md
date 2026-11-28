@@ -116,17 +116,17 @@ Use Linkjob AI alongside meeting tools such as **Zoom, Google Meet, Microsoft Te
 
 > **Zoom setup:** Only the Zoom desktop app requires a specific screen-sharing configuration. Follow the setup guidance in the [official website FAQ](https://www.linkjob.ai/) and test it before your session. No additional setup is needed on other platforms.
 
-## 📥 Downloads — v0.6.4
+## 📥 Downloads
 
 Choose the installer for your operating system.
 
 | Platform | Architecture / Package | Download |
 | --- | --- | --- |
-| macOS | Universal (Intel + Apple Silicon) | [Download DMG](https://github.com/teddyxiong/linkjobclient/releases/download/app-v0.6.4/LinkjobAI_0.6.4_universal.dmg) |
-| Windows | x64 | [Download EXE](https://github.com/teddyxiong/linkjobclient/releases/download/app-v0.6.4/LinkjobAI_0.6.4_x64-setup.exe) |
-| Linux | x64 — RPM | [Download RPM](https://github.com/teddyxiong/linkjobclient/releases/download/app-v0.6.4/LinkjobAI-0.6.4-1.x86_64.rpm) |
-| Linux | x64 — AppImage | [Download AppImage](https://github.com/teddyxiong/linkjobclient/releases/download/app-v0.6.4/LinkjobAI_0.6.4_amd64.AppImage) |
-| Linux | x64 — DEB | [Download DEB](https://github.com/teddyxiong/linkjobclient/releases/download/app-v0.6.4/LinkjobAI_0.6.4_amd64.deb) |
+| macOS | Universal (Intel + Apple Silicon) | [Download DMG](https://www.linkjob.ai/download/latest/LinkjobAI_universal.dmg) |
+| Windows | x64 | [Download EXE](https://www.linkjob.ai/download/latest/LinkjobAI_x64-setup.exe) |
+| Linux | x64 — RPM | [Download RPM](https://www.linkjob.ai/download/latest/LinkjobAI-0.1.4-1.x86_64.rpm) |
+| Linux | x64 — AppImage | [Download AppImage](https://www.linkjob.ai/download/latest/LinkjobAI_0.1.4_amd64.AppImage) |
+| Linux | x64 — DEB | [Download DEB](https://www.linkjob.ai/download/latest/LinkjobAI_0.1.4_amd64.deb) |
 
 For newer versions and installation instructions, visit the [official Linkjob AI download page](https://www.linkjob.ai/downloads/).
 
